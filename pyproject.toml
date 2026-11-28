@@ -1,0 +1,10 @@
+[project]
+name = 'costrep-cli'
+version = '0.1.0'
+description = 'Aggregate JSONL token usage into per-day and per-model cost tables.'
+authors = [{ name = 'bviver1739' }]
+requires-python = '>=3.11'
+dependencies = []
+
+[project.scripts]
+costrep = 'costrep.cli:main'
